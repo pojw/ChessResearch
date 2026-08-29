@@ -1,0 +1,11 @@
+start enviroment 
+python -m venv .venv
+
+actiavted on powershell 
+.venv\Scripts\Activate.ps1
+
+On macOS/Linux:
+source .venv/bin/activate
+
+install
+pip install -r requirements.txt
